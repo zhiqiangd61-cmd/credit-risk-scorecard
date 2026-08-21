@@ -1,0 +1,5 @@
+﻿feature,group,sample_count,bad_rate
+MonthlyIncome,Observed,120269,0.06948590243537403
+MonthlyIncome,Missing,29731,0.05613669234132723
+NumberOfDependents,Observed,146076,0.0674101152824557
+NumberOfDependents,Missing,3924,0.04561671763506626

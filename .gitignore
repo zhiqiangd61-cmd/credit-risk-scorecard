@@ -1,0 +1,20 @@
+# Jupyter缓存
+.ipynb_checkpoints/
+
+# Python缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+venv/
+.env
+
+# PyCharm配置
+.idea/
+
+# 原始数据步不上传GitHub
+data/raw/*.csv
+
+# 客户级评分明细不上传
+outputs/test_customer_scores.csv
